@@ -7,6 +7,8 @@ In this project, a Quran program under Windows has been developed with the C# pr
 This Quran program includes the text of all the surahs of the Holy Quran along with the recitation of the verses of the Quran by several reputable global reciters, as well as the translation texts of the verses of the Quran in three languages: Persian, Kurdish, and English, along with the audio of the translated texts in all three languages. 
 The project's source code is provided in this repository.  
 <br>
+<picture><img height="80px" src="README/icon.png" alt="icon"></picture>  
+
 
 #### The program features include: 
 - Complete customization of all forms and different parts of the program according to the user's wishes and tastes, 
@@ -14,6 +16,7 @@ The project's source code is provided in this repository.
 - Automatic scrolling of the verse text and the translation text in sync with the progress of the corresponding audio playback, 
 - Glass forms used for all different parts of the program with the possibility of their complete customization.
 <br>
+
 
 
 ### Compile the program
